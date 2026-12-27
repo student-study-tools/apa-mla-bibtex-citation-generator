@@ -51,7 +51,7 @@ Browse the full hub: [https://student-study-tools.github.io/apa-mla-bibtex-citat
 - [Instant URL to BibTeX Generator (For Overleaf & LaTeX)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/tools/bibtex-generator/): Turn any ArXiv paper, website, or GitHub repo into clean BibTeX ready for Overleaf.
 - [Free APA 7th Edition Citation Generator](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/tools/apa-7-generator/): Generate accurate APA 7 in-text and reference list citations in seconds.
 - [Free MLA 9 Works Cited Generator](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/tools/mla-9-generator/): Build spotless MLA 9 Works Cited entries from any webpage, book, or video.
-- [APA vs MLA vs Chicago: Which Style Do You Need?](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/guides/apa-vs-mla-vs-chicago/): Clear side-by-side comparison by subject, in-text style, and date placement.
+- [APA vs MLA vs Chicago, Which Style Do You Need?](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/guides/apa-vs-mla-vs-chicago/): Clear side-by-side comparison by subject, in-text style, and date placement.
 - [How to Cite a Website With No Author or Date (APA & MLA)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/guides/cite-missing-author-or-date/): Exact rules for corporate authors, missing dates, and retrieval dates.
 
 ## Citation Generator vs Citation Machine and EasyBib
