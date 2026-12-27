@@ -1,0 +1,59 @@
+# Generate APA, MLA, Chicago & BibTeX Citations
+
+> Create accurate academic citations right from the open Chrome tab. Supports APA 7, MLA 9, Chicago, Harvard, IEEE & BibTeX.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/icmakikcahiegbdpgkcbafjblcgaenkb?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=student-study-tools__apa-mla-bibtex-citation-generator
+- Guides & Directory: https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/
+- Alternatives Hub: https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/
+- GitHub Repository: https://github.com/student-study-tools/apa-mla-bibtex-citation-generator
+- Sitemap: https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/sitemap.xml
+
+## Alternatives & comparisons
+- [Fast, Ad-Free Alternative to Citation Machine](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/citation-machine-alternative/)
+- [Free Ad-Free Alternative to EasyBib](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/easybib-alternative/)
+- [Citation Generator vs MyBib (Direct Tab Capture)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/mybib-alternative/)
+- [Quick Citations Without Installing Desktop Zotero](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/zotero-connector-lite/)
+- [Citation Generator vs Scribbr](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/compare/scribbr-alternative/)
+
+## Popular entity guides
+- [How to Cite a Website in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/website-in-apa-7/)
+- [How to Cite a Website in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/website-in-mla-9/)
+- [How to Cite a Website in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/website-in-chicago-17/)
+- [How to Cite a YouTube Video in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/youtube-video-in-apa-7/)
+- [How to Cite a YouTube Video in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/youtube-video-in-mla-9/)
+- [How to Cite a YouTube Video in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/youtube-video-in-chicago-17/)
+- [How to Cite a TikTok Video in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tiktok-video-in-apa-7/)
+- [How to Cite a TikTok Video in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tiktok-video-in-mla-9/)
+- [How to Cite a TikTok Video in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tiktok-video-in-chicago-17/)
+- [How to Cite a Podcast Episode in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/podcast-in-apa-7/)
+- [How to Cite a Podcast Episode in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/podcast-in-mla-9/)
+- [How to Cite a Podcast Episode in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/podcast-in-chicago-17/)
+- [How to Cite a ChatGPT in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/chatgpt-in-apa-7/)
+- [How to Cite a ChatGPT in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/chatgpt-in-mla-9/)
+- [How to Cite a ChatGPT in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/chatgpt-in-chicago-17/)
+- [How to Cite a Claude AI in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/claude-in-apa-7/)
+- [How to Cite a Claude AI in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/claude-in-mla-9/)
+- [How to Cite a Claude AI in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/claude-in-chicago-17/)
+- [How to Cite a PDF Document in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/pdf-in-apa-7/)
+- [How to Cite a PDF Document in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/pdf-in-mla-9/)
+- [How to Cite a PDF Document in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/pdf-in-chicago-17/)
+- [How to Cite a Journal Article in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/journal-article-in-apa-7/)
+- [How to Cite a Journal Article in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/journal-article-in-mla-9/)
+- [How to Cite a Journal Article in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/journal-article-in-chicago-17/)
+- [How to Cite a Book in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/book-in-apa-7/)
+- [How to Cite a Book in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/book-in-mla-9/)
+- [How to Cite a Book in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/book-in-chicago-17/)
+- [How to Cite a Newspaper Article in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/newspaper-in-apa-7/)
+- [How to Cite a Newspaper Article in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/newspaper-in-mla-9/)
+- [How to Cite a Newspaper Article in Chicago 17 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/newspaper-in-chicago-17/)
+- [How to Cite a Wikipedia in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/wikipedia-in-apa-7/)
+- [How to Cite a Wikipedia in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/wikipedia-in-mla-9/)
+- [How to Cite a Wikipedia in BibTeX (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/wikipedia-in-bibtex/)
+- [How to Cite a Reddit Post in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/reddit-post-in-apa-7/)
+- [How to Cite a Reddit Post in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/reddit-post-in-mla-9/)
+- [How to Cite a Reddit Post in Harvard (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/reddit-post-in-harvard/)
+- [How to Cite a X / Twitter Post in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tweet-in-apa-7/)
+- [How to Cite a X / Twitter Post in MLA 9 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tweet-in-mla-9/)
+- [How to Cite a X / Twitter Post in BibTeX (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/tweet-in-bibtex/)
+- [How to Cite a Supreme Court Case in APA 7 (+ 1-Click Generator)](https://student-study-tools.github.io/apa-mla-bibtex-citation-generator/how-to-cite/supreme-court-case-in-apa-7/)

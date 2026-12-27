@@ -1,0 +1,482 @@
+[
+  {
+    "source_type": "Website",
+    "citation_style": "APA 7",
+    "category": "Web",
+    "template_hint": "Auto-pull title, author, date & URL from any Website tab into APA 7 format.",
+    "required_fields": "Author or site owner, date (or n.d.), page title, site name, URL",
+    "pattern_template": "Author/Org. (Year). Title [Website]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Website",
+    "citation_style": "MLA 9",
+    "category": "Web",
+    "template_hint": "Auto-pull title, author, date & URL from any Website tab into MLA 9 format.",
+    "required_fields": "Author or site owner, date (or n.d.), page title, site name, URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Website)."
+  },
+  {
+    "source_type": "Website",
+    "citation_style": "Chicago 17",
+    "category": "Web",
+    "template_hint": "Auto-pull title, author, date & URL from any Website tab into Chicago 17 format.",
+    "required_fields": "Author or site owner, date (or n.d.), page title, site name, URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (Website)."
+  },
+  {
+    "source_type": "YouTube Video",
+    "citation_style": "APA 7",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any YouTube Video tab into APA 7 format.",
+    "required_fields": "Channel/creator, upload date, video title, YouTube URL",
+    "pattern_template": "Creator. (Year, Month Day). Title [Video]. Platform. https://..."
+  },
+  {
+    "source_type": "YouTube Video",
+    "citation_style": "MLA 9",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any YouTube Video tab into MLA 9 format.",
+    "required_fields": "Channel/creator, upload date, video title, YouTube URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (YouTube Video)."
+  },
+  {
+    "source_type": "YouTube Video",
+    "citation_style": "Chicago 17",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any YouTube Video tab into Chicago 17 format.",
+    "required_fields": "Channel/creator, upload date, video title, YouTube URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (YouTube Video)."
+  },
+  {
+    "source_type": "TikTok Video",
+    "citation_style": "APA 7",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any TikTok Video tab into APA 7 format.",
+    "required_fields": "Creator handle, full date, caption/title, TikTok URL",
+    "pattern_template": "Creator. (Year, Month Day). Title [Video]. Platform. https://..."
+  },
+  {
+    "source_type": "TikTok Video",
+    "citation_style": "MLA 9",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any TikTok Video tab into MLA 9 format.",
+    "required_fields": "Creator handle, full date, caption/title, TikTok URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (TikTok Video)."
+  },
+  {
+    "source_type": "TikTok Video",
+    "citation_style": "Chicago 17",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any TikTok Video tab into Chicago 17 format.",
+    "required_fields": "Creator handle, full date, caption/title, TikTok URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (TikTok Video)."
+  },
+  {
+    "source_type": "Podcast Episode",
+    "citation_style": "APA 7",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Podcast Episode tab into APA 7 format.",
+    "required_fields": "Host, full date, episode title, show name, platform/URL",
+    "pattern_template": "Author/Org. (Year). Title [Podcast Episode]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Podcast Episode",
+    "citation_style": "MLA 9",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Podcast Episode tab into MLA 9 format.",
+    "required_fields": "Host, full date, episode title, show name, platform/URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Podcast Episode)."
+  },
+  {
+    "source_type": "Podcast Episode",
+    "citation_style": "Chicago 17",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Podcast Episode tab into Chicago 17 format.",
+    "required_fields": "Host, full date, episode title, show name, platform/URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (Podcast Episode)."
+  },
+  {
+    "source_type": "ChatGPT",
+    "citation_style": "APA 7",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any ChatGPT tab into APA 7 format.",
+    "required_fields": "Model vendor (OpenAI), model/version, prompt date, share URL",
+    "pattern_template": "Vendor. (Year). Model Name (Month Day version) [Large language model]. https://..."
+  },
+  {
+    "source_type": "ChatGPT",
+    "citation_style": "MLA 9",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any ChatGPT tab into MLA 9 format.",
+    "required_fields": "Model vendor (OpenAI), model/version, prompt date, share URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (ChatGPT)."
+  },
+  {
+    "source_type": "ChatGPT",
+    "citation_style": "Chicago 17",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any ChatGPT tab into Chicago 17 format.",
+    "required_fields": "Model vendor (OpenAI), model/version, prompt date, share URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (ChatGPT)."
+  },
+  {
+    "source_type": "Claude AI",
+    "citation_style": "APA 7",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any Claude AI tab into APA 7 format.",
+    "required_fields": "Model vendor (Anthropic), model/version, prompt date, share URL",
+    "pattern_template": "Vendor. (Year). Model Name (Month Day version) [Large language model]. https://..."
+  },
+  {
+    "source_type": "Claude AI",
+    "citation_style": "MLA 9",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any Claude AI tab into MLA 9 format.",
+    "required_fields": "Model vendor (Anthropic), model/version, prompt date, share URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Claude AI)."
+  },
+  {
+    "source_type": "Claude AI",
+    "citation_style": "Chicago 17",
+    "category": "AI",
+    "template_hint": "Auto-pull title, author, date & URL from any Claude AI tab into Chicago 17 format.",
+    "required_fields": "Model vendor (Anthropic), model/version, prompt date, share URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (Claude AI)."
+  },
+  {
+    "source_type": "PDF Document",
+    "citation_style": "APA 7",
+    "category": "Documents",
+    "template_hint": "Auto-pull title, author, date & URL from any PDF Document tab into APA 7 format.",
+    "required_fields": "Author/org, year, document title, publisher/site, direct PDF URL",
+    "pattern_template": "Author/Org. (Year). Title [PDF Document]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "PDF Document",
+    "citation_style": "MLA 9",
+    "category": "Documents",
+    "template_hint": "Auto-pull title, author, date & URL from any PDF Document tab into MLA 9 format.",
+    "required_fields": "Author/org, year, document title, publisher/site, direct PDF URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (PDF Document)."
+  },
+  {
+    "source_type": "PDF Document",
+    "citation_style": "Chicago 17",
+    "category": "Documents",
+    "template_hint": "Auto-pull title, author, date & URL from any PDF Document tab into Chicago 17 format.",
+    "required_fields": "Author/org, year, document title, publisher/site, direct PDF URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (PDF Document)."
+  },
+  {
+    "source_type": "Journal Article",
+    "citation_style": "APA 7",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Journal Article tab into APA 7 format.",
+    "required_fields": "Authors, year, article title, journal, volume(issue), pages, DOI",
+    "pattern_template": "Author, A. A. (Year). Title of article. Journal Name, Vol(Issue), pp-pp. https://doi.org/..."
+  },
+  {
+    "source_type": "Journal Article",
+    "citation_style": "MLA 9",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Journal Article tab into MLA 9 format.",
+    "required_fields": "Authors, year, article title, journal, volume(issue), pages, DOI",
+    "pattern_template": "Author. \"Article Title.\" Journal Name, vol. X, no. Y, Year, pp. X-Y. DOI."
+  },
+  {
+    "source_type": "Journal Article",
+    "citation_style": "Chicago 17",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Journal Article tab into Chicago 17 format.",
+    "required_fields": "Authors, year, article title, journal, volume(issue), pages, DOI",
+    "pattern_template": "Author. \"Article Title.\" Journal Name Vol, no. Issue (Year): pp-pp. https://doi.org/..."
+  },
+  {
+    "source_type": "Book",
+    "citation_style": "APA 7",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Book tab into APA 7 format.",
+    "required_fields": "Author, publication year, book title, publisher",
+    "pattern_template": "Author, A. A. (Year). Title of book. Publisher."
+  },
+  {
+    "source_type": "Book",
+    "citation_style": "MLA 9",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Book tab into MLA 9 format.",
+    "required_fields": "Author, publication year, book title, publisher",
+    "pattern_template": "Author. Book Title. Publisher, Year."
+  },
+  {
+    "source_type": "Book",
+    "citation_style": "Chicago 17",
+    "category": "Academic",
+    "template_hint": "Auto-pull title, author, date & URL from any Book tab into Chicago 17 format.",
+    "required_fields": "Author, publication year, book title, publisher",
+    "pattern_template": "Author. Book Title. City: Publisher, Year."
+  },
+  {
+    "source_type": "Newspaper Article",
+    "citation_style": "APA 7",
+    "category": "News",
+    "template_hint": "Auto-pull title, author, date & URL from any Newspaper Article tab into APA 7 format.",
+    "required_fields": "Author, full date, headline, publication name, URL",
+    "pattern_template": "Author/Org. (Year). Title [Newspaper Article]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Newspaper Article",
+    "citation_style": "MLA 9",
+    "category": "News",
+    "template_hint": "Auto-pull title, author, date & URL from any Newspaper Article tab into MLA 9 format.",
+    "required_fields": "Author, full date, headline, publication name, URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Newspaper Article)."
+  },
+  {
+    "source_type": "Newspaper Article",
+    "citation_style": "Chicago 17",
+    "category": "News",
+    "template_hint": "Auto-pull title, author, date & URL from any Newspaper Article tab into Chicago 17 format.",
+    "required_fields": "Author, full date, headline, publication name, URL",
+    "pattern_template": "Author. \"Title.\" Site or Publisher. Last modified / accessed Date. URL. (Newspaper Article)."
+  },
+  {
+    "source_type": "Wikipedia",
+    "citation_style": "APA 7",
+    "category": "Reference",
+    "template_hint": "Auto-pull title, author, date & URL from any Wikipedia tab into APA 7 format.",
+    "required_fields": "Entry title, last-edited date, Wikipedia, permanent revision URL",
+    "pattern_template": "Author/Org. (Year). Title [Wikipedia]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Wikipedia",
+    "citation_style": "MLA 9",
+    "category": "Reference",
+    "template_hint": "Auto-pull title, author, date & URL from any Wikipedia tab into MLA 9 format.",
+    "required_fields": "Entry title, last-edited date, Wikipedia, permanent revision URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Wikipedia)."
+  },
+  {
+    "source_type": "Wikipedia",
+    "citation_style": "BibTeX",
+    "category": "Reference",
+    "template_hint": "Auto-pull title, author, date & URL from any Wikipedia tab into BibTeX format.",
+    "required_fields": "Entry title, last-edited date, Wikipedia, permanent revision URL",
+    "pattern_template": "@misc{key, author={...}, title={...}, year={YYYY}, howpublished={Wikipedia}, url={...}}"
+  },
+  {
+    "source_type": "Reddit Post",
+    "citation_style": "APA 7",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any Reddit Post tab into APA 7 format.",
+    "required_fields": "Username, post date, post title, subreddit, permalink URL",
+    "pattern_template": "Author/Org. (Year). Title [Reddit Post]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Reddit Post",
+    "citation_style": "MLA 9",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any Reddit Post tab into MLA 9 format.",
+    "required_fields": "Username, post date, post title, subreddit, permalink URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Reddit Post)."
+  },
+  {
+    "source_type": "Reddit Post",
+    "citation_style": "Harvard",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any Reddit Post tab into Harvard format.",
+    "required_fields": "Username, post date, post title, subreddit, permalink URL",
+    "pattern_template": "Author/Org (Year) Title [Reddit Post]. Available at: URL (Accessed: Date)."
+  },
+  {
+    "source_type": "X / Twitter Post",
+    "citation_style": "APA 7",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any X / Twitter Post tab into APA 7 format.",
+    "required_fields": "Author name and @handle, full date, post text snippet, post URL",
+    "pattern_template": "Author/Org. (Year). Title [X / Twitter Post]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "X / Twitter Post",
+    "citation_style": "MLA 9",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any X / Twitter Post tab into MLA 9 format.",
+    "required_fields": "Author name and @handle, full date, post text snippet, post URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (X / Twitter Post)."
+  },
+  {
+    "source_type": "X / Twitter Post",
+    "citation_style": "BibTeX",
+    "category": "Social",
+    "template_hint": "Auto-pull title, author, date & URL from any X / Twitter Post tab into BibTeX format.",
+    "required_fields": "Author name and @handle, full date, post text snippet, post URL",
+    "pattern_template": "@misc{key, author={...}, title={...}, year={YYYY}, howpublished={X / Twitter Post}, url={...}}"
+  },
+  {
+    "source_type": "Supreme Court Case",
+    "citation_style": "APA 7",
+    "category": "Legal",
+    "template_hint": "Auto-pull title, author, date & URL from any Supreme Court Case tab into APA 7 format.",
+    "required_fields": "Case name, U.S. Reports volume, page number, decision year",
+    "pattern_template": "Party v. Party, Vol U.S. Page (Year). https://..."
+  },
+  {
+    "source_type": "Supreme Court Case",
+    "citation_style": "MLA 9",
+    "category": "Legal",
+    "template_hint": "Auto-pull title, author, date & URL from any Supreme Court Case tab into MLA 9 format.",
+    "required_fields": "Case name, U.S. Reports volume, page number, decision year",
+    "pattern_template": "Party v. Party. Vol. U.S. Page. Supreme Court of the United States. Year."
+  },
+  {
+    "source_type": "Supreme Court Case",
+    "citation_style": "Harvard",
+    "category": "Legal",
+    "template_hint": "Auto-pull title, author, date & URL from any Supreme Court Case tab into Harvard format.",
+    "required_fields": "Case name, U.S. Reports volume, page number, decision year",
+    "pattern_template": "Author/Org (Year) Title [Supreme Court Case]. Available at: URL (Accessed: Date)."
+  },
+  {
+    "source_type": "Clinical Trial",
+    "citation_style": "APA 7",
+    "category": "Medical",
+    "template_hint": "Auto-pull title, author, date & URL from any Clinical Trial tab into APA 7 format.",
+    "required_fields": "Sponsor or PI, trial title, NCT identifier, year/status, ClinicalTrials.gov URL",
+    "pattern_template": "Author/Org. (Year). Title [Clinical Trial]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Clinical Trial",
+    "citation_style": "MLA 9",
+    "category": "Medical",
+    "template_hint": "Auto-pull title, author, date & URL from any Clinical Trial tab into MLA 9 format.",
+    "required_fields": "Sponsor or PI, trial title, NCT identifier, year/status, ClinicalTrials.gov URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Clinical Trial)."
+  },
+  {
+    "source_type": "Clinical Trial",
+    "citation_style": "BibTeX",
+    "category": "Medical",
+    "template_hint": "Auto-pull title, author, date & URL from any Clinical Trial tab into BibTeX format.",
+    "required_fields": "Sponsor or PI, trial title, NCT identifier, year/status, ClinicalTrials.gov URL",
+    "pattern_template": "@misc{key, author={...}, title={...}, year={YYYY}, howpublished={Clinical Trial}, url={...}}"
+  },
+  {
+    "source_type": "Government Report",
+    "citation_style": "APA 7",
+    "category": "Official",
+    "template_hint": "Auto-pull title, author, date & URL from any Government Report tab into APA 7 format.",
+    "required_fields": "Agency name, year, report title, report number, URL",
+    "pattern_template": "Author/Org. (Year). Title [Government Report]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Government Report",
+    "citation_style": "MLA 9",
+    "category": "Official",
+    "template_hint": "Auto-pull title, author, date & URL from any Government Report tab into MLA 9 format.",
+    "required_fields": "Agency name, year, report title, report number, URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Government Report)."
+  },
+  {
+    "source_type": "Government Report",
+    "citation_style": "Harvard",
+    "category": "Official",
+    "template_hint": "Auto-pull title, author, date & URL from any Government Report tab into Harvard format.",
+    "required_fields": "Agency name, year, report title, report number, URL",
+    "pattern_template": "Author/Org (Year) Title [Government Report]. Available at: URL (Accessed: Date)."
+  },
+  {
+    "source_type": "TED Talk",
+    "citation_style": "APA 7",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any TED Talk tab into APA 7 format.",
+    "required_fields": "Speaker, month/year, talk title, TED platform, URL",
+    "pattern_template": "Creator. (Year, Month Day). Title [Video]. Platform. https://..."
+  },
+  {
+    "source_type": "TED Talk",
+    "citation_style": "MLA 9",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any TED Talk tab into MLA 9 format.",
+    "required_fields": "Speaker, month/year, talk title, TED platform, URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (TED Talk)."
+  },
+  {
+    "source_type": "TED Talk",
+    "citation_style": "BibTeX",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any TED Talk tab into BibTeX format.",
+    "required_fields": "Speaker, month/year, talk title, TED platform, URL",
+    "pattern_template": "@misc{key, author={...}, title={...}, year={YYYY}, howpublished={TED Talk}, url={...}}"
+  },
+  {
+    "source_type": "Netflix Show",
+    "citation_style": "APA 7",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Netflix Show tab into APA 7 format.",
+    "required_fields": "Creator/executive producer, release years, series title, platform, URL",
+    "pattern_template": "Author/Org. (Year). Title [Netflix Show]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Netflix Show",
+    "citation_style": "MLA 9",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Netflix Show tab into MLA 9 format.",
+    "required_fields": "Creator/executive producer, release years, series title, platform, URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Netflix Show)."
+  },
+  {
+    "source_type": "Netflix Show",
+    "citation_style": "Harvard",
+    "category": "Media",
+    "template_hint": "Auto-pull title, author, date & URL from any Netflix Show tab into Harvard format.",
+    "required_fields": "Creator/executive producer, release years, series title, platform, URL",
+    "pattern_template": "Author/Org (Year) Title [Netflix Show]. Available at: URL (Accessed: Date)."
+  },
+  {
+    "source_type": "Dataset",
+    "citation_style": "APA 7",
+    "category": "Research",
+    "template_hint": "Auto-pull title, author, date & URL from any Dataset tab into APA 7 format.",
+    "required_fields": "Creator/org, year, dataset title, version, repository, DOI or URL",
+    "pattern_template": "Author/Org. (Year). Title [Dataset]. Site or Publisher. https://..."
+  },
+  {
+    "source_type": "Dataset",
+    "citation_style": "MLA 9",
+    "category": "Research",
+    "template_hint": "Auto-pull title, author, date & URL from any Dataset tab into MLA 9 format.",
+    "required_fields": "Creator/org, year, dataset title, version, repository, DOI or URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (Dataset)."
+  },
+  {
+    "source_type": "Dataset",
+    "citation_style": "BibTeX",
+    "category": "Research",
+    "template_hint": "Auto-pull title, author, date & URL from any Dataset tab into BibTeX format.",
+    "required_fields": "Creator/org, year, dataset title, version, repository, DOI or URL",
+    "pattern_template": "@misc{key, author={...}, title={...}, year={YYYY}, howpublished={Dataset}, url={...}}"
+  },
+  {
+    "source_type": "GitHub Repository",
+    "citation_style": "APA 7",
+    "category": "Code",
+    "template_hint": "Auto-pull title, author, date & URL from any GitHub Repository tab into APA 7 format.",
+    "required_fields": "Author/org, repo name, release tag or commit hash, year, GitHub URL",
+    "pattern_template": "Author/Org. (Year). Repository name (Version) [Software]. GitHub. https://github.com/..."
+  },
+  {
+    "source_type": "GitHub Repository",
+    "citation_style": "MLA 9",
+    "category": "Code",
+    "template_hint": "Auto-pull title, author, date & URL from any GitHub Repository tab into MLA 9 format.",
+    "required_fields": "Author/org, repo name, release tag or commit hash, year, GitHub URL",
+    "pattern_template": "Author. \"Title.\" Platform/Site, Date, URL. (GitHub Repository)."
+  },
+  {
+    "source_type": "GitHub Repository",
+    "citation_style": "Harvard",
+    "category": "Code",
+    "template_hint": "Auto-pull title, author, date & URL from any GitHub Repository tab into Harvard format.",
+    "required_fields": "Author/org, repo name, release tag or commit hash, year, GitHub URL",
+    "pattern_template": "Author/Org (Year) Title [GitHub Repository]. Available at: URL (Accessed: Date)."
+  }
+]

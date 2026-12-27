@@ -1,0 +1,102 @@
+[
+  {
+    "style_name": "APA 7th Edition",
+    "academic_field": "Psychology & Social Sciences",
+    "format_snippet": "Author, A. A. (Year). Title. Publisher. URL"
+  },
+  {
+    "style_name": "MLA 9th Edition",
+    "academic_field": "Humanities & Literature",
+    "format_snippet": "Author Last, First. \"Title.\" Container, Date, URL."
+  },
+  {
+    "style_name": "Chicago 17th (Notes & Bib)",
+    "academic_field": "History & Arts",
+    "format_snippet": "Footnotes + Bibliography entry format"
+  },
+  {
+    "style_name": "Chicago 17th (Author-Date)",
+    "academic_field": "Sciences & Social Sciences",
+    "format_snippet": "(Author Year, page) + Reference list"
+  },
+  {
+    "style_name": "Harvard",
+    "academic_field": "UK & Business Universities",
+    "format_snippet": "Author, A. (Year) Title. Available at: URL (Accessed: Date)."
+  },
+  {
+    "style_name": "IEEE",
+    "academic_field": "Engineering & Computer Science",
+    "format_snippet": "[1] A. Author, \"Title,\" Journal, vol., pp., Year."
+  },
+  {
+    "style_name": "Vancouver",
+    "academic_field": "Medicine & Life Sciences",
+    "format_snippet": "Numbered superscript citations in order of appearance"
+  },
+  {
+    "style_name": "AMA 11th Edition",
+    "academic_field": "Medical Journals",
+    "format_snippet": "American Medical Association numeric style"
+  },
+  {
+    "style_name": "ASA 7th Edition",
+    "academic_field": "Sociology",
+    "format_snippet": "Author-date with hanging indent reference list"
+  },
+  {
+    "style_name": "Turabian 9th Edition",
+    "academic_field": "Student Papers",
+    "format_snippet": "Simplified Chicago Manual for students"
+  },
+  {
+    "style_name": "OSCOLA",
+    "academic_field": "UK Law",
+    "format_snippet": "Footnote legal citation standard"
+  },
+  {
+    "style_name": "Bluebook",
+    "academic_field": "US Law",
+    "format_snippet": "Legal memoranda and law review citations"
+  },
+  {
+    "style_name": "CSE",
+    "academic_field": "Biology & Life Sciences",
+    "format_snippet": "Council of Science Editors 3 systems"
+  },
+  {
+    "style_name": "ACS",
+    "academic_field": "Chemistry",
+    "format_snippet": "American Chemical Society style"
+  },
+  {
+    "style_name": "APSA",
+    "academic_field": "Political Science",
+    "format_snippet": "American Political Science Association"
+  },
+  {
+    "style_name": "AAA",
+    "academic_field": "Anthropology",
+    "format_snippet": "American Anthropological Association"
+  },
+  {
+    "style_name": "BibTeX",
+    "academic_field": "LaTeX / Overleaf",
+    "format_snippet": "@article{key, author={}, title={}, year={}}"
+  },
+  {
+    "style_name": "RIS Export",
+    "academic_field": "Zotero / Mendeley / EndNote",
+    "format_snippet": "Tagged plain-text reference interchange format"
+  },
+  {
+    "style_name": "CSL-JSON",
+    "academic_field": "Academic Tools",
+    "format_snippet": "Structured JSON citation data for Pandoc/Zotero"
+  },
+  {
+    "style_name": "MHRA",
+    "academic_field": "Humanities (UK)",
+    "format_snippet": "Modern Humanities Research Association footnotes"
+  }
+]
