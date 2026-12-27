@@ -1,4 +1,4 @@
-# Generate APA, MLA, Chicago & BibTeX Citations
+# Generate APA, MLA, Chicago, and BibTeX citations
 
 > Create accurate academic citations right from the open Chrome tab. Supports APA 7, MLA 9, Chicago, Harvard, IEEE & BibTeX.
 
